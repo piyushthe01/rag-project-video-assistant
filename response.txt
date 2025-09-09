@@ -1,0 +1,3 @@
+What are inline elements in HTML and why would you like to use them? In video 8, at timestamp 79.0-82.0, the instructor explains that inline elements are useful when you want an element to take up only the space it needs and not affect the surrounding layout. 
+
+In this video, the instructor also mentions heading, paragraphs, and links as examples of inline elements (video 8, timestamp 583.6-586.6). Additionally, they refer to inline CSS as "inline element."
