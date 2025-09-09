@@ -1,3 +1,4 @@
+
 # RAG-based Video Assistant for Course Content Retrieval
 
 This project is a **RAG (Retrieval-Augmented Generation)** based video assistant that helps users search through course videos and retrieve specific content based on a question. By processing downloaded course videos from YouTube, the assistant provides relevant video names, numbers, and timestamps where the requested topic is discussed.
@@ -61,6 +62,7 @@ This project uses **only open-source models running locally**. No paid APIs were
 ## 📂 **Project Structure**
 
 
+
 RAG Project/
 ├── audios/ # Folder storing audio files (excluded from GitHub)
 ├── Videos/ # Folder storing video files (excluded from GitHub)
@@ -92,16 +94,18 @@ RAG Project/
    ```bash
    git clone https://github.com/your-username/rag-video-assistant.git
    cd rag-video-assistant
-2.Install required Python packages:
+
+
+Install required Python packages:
 
 pip install pandas scikit-learn numpy requests joblib
 
 
-3.Set up .gitignore to exclude large files such as audios/, Videos/, whisper/, and embeddings.joblib.
+Set up .gitignore to exclude large files such as audios/, Videos/, whisper/, and embeddings.joblib.
 
-4.Download videos and process them using the provided scripts.
+Download videos and process them using the provided scripts.
 
-Usage
+🟠 Usage
 
 Run the preprocessing scripts to convert videos into audio and then into text and embeddings.
 
@@ -111,11 +115,13 @@ The system will return relevant video information and timestamps where the topic
 
 Check response.txt for the assistant’s output.
 
-Customization
+⚙ Customization
 
 Add new videos by converting them and updating the embeddings.
 
 Fine-tune the prompt used in process_incoming.py to adjust the assistant’s tone or format.
+
+Expand the dataset by including new courses from YouTube or other sources.
 
 📜 License
 
@@ -132,5 +138,3 @@ Let me know if you want:
 ✔ This formatted in Markdown ready to copy-paste  
 ✔ A sample `.gitignore` file to go with it  
 ✔ Additional sections like "Known Issues" or "Contributing Guidelines" added next!
-
-Expand the dataset by including new courses from YouTube or other sources.
